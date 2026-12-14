@@ -5,3 +5,6 @@ __pycache__/
 .env
 artifacts/
 output/
+data/*.db
+data/*.db-wal
+data/*.db-shm
